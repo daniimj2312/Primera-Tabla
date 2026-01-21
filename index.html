@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de Calificaciones</title>
+    <link rel="stylesheet" href="./styles.css">
+    <style>
+         body {
+         font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+         background-color: aliceblue;
+         }
+    </style>
+</head>
+<body>
+ <main>
+   <table border="">
+    <!-- TITULO DE LA TABLA -->
+     <caption>
+        Calificaciones de los alumnos
+     </caption>
+
+     <!-- CABECERA O ENCABEZADO DE LA PAGINA-->
+      <thead>
+        <tr>
+            <th rowspan="2">Estudiante</th>
+            <th colspan="3">Calificación</th>
+        </tr>
+        <tr>
+            <th>1era Evaluación</th>
+            <th>2da Evaluación</th>
+            <th>Promedio Final</th>
+        </tr>
+      </thead>
+
+      <!-- CUPERO PRINCIPAL DE LA TABLA -->
+       <tbody>
+        <tr>
+            <td>Judá</td>
+            <td>15</td>
+            <td>18</td>
+            <td>17</td>
+        </tr>
+        <tr>
+            <td>Esteban</td>
+            <td>14</td>
+            <td>05</td>
+            <td>10</td>
+        </tr>
+       </tbody>
+
+       <!-- PIE DE LA TABLA -->
+        <tfoot>
+            <tr>
+               <td colspan="3">Números de Alumnos aprobados:</td>
+               <td>1 Alumno (50%)</td> 
+            </tr>
+        </tfoot>
+   </table>
+ </main>   
+</body>
+</html>
